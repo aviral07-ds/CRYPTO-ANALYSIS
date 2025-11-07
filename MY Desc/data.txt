@@ -1,0 +1,6 @@
+Data is a collection of facts, figures, and statistics that can be measured, analyzed, and interpreted.
+It can be structured (like databases) or unstructured (like videos, images, and social media posts).
+Data Analytics is the process of examining raw data to find patterns, trends, and insights.
+It helps organizations make data-driven decisions instead of relying on guesswork.
+Analytics involves steps like data cleaning, visualization, and interpretation.
+Tools like Power BI, Excel, Python, and SQL are commonly used for data analysis.
